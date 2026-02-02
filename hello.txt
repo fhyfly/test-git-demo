@@ -1,4 +1,3 @@
 Hello Git, this is my first test.
 Hello Git, this is my second test.
-这是在 dev 分支上的修改。
 主分支说：我是老大。
